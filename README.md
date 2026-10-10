@@ -1,6 +1,6 @@
 # Hi, I'm Priyanshu Srivastava 👋
 
-### Management Consulting  • Prooduct • Data Analytics • Strategy
+### Management Consulting  • Product • Data Analytics • Strategy
 
 > **Solving business problems, building products and transforming data into actionable decisions.**
 

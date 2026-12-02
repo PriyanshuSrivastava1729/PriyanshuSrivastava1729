@@ -35,7 +35,7 @@ This project analyzes retail inventory and demand data to identify inventory ine
 
 ---
 
-### 🚲 [Bike Share User Patterns Analysis Dashboard](https://github.com/PriyanshuSrivastava1729/Bike-Share-User-Patterns-Business-Insights)
+### 🚲 [Bike Share User Patterns Analysis](https://github.com/PriyanshuSrivastava1729/Bike-Share-User-Patterns-Business-Insights)
 Analyzed customer demographics, purchasing behavior, and sales trends using SQL, Excel, and Power BI. Developed interactive dashboards to identify key drivers of bike purchases and deliver actionable business insights.
 
 **Tech Stack:** SQL • Power BI • Excel
